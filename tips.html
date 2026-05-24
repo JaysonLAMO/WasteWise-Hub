@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Tips — WasteWise Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="icon" href="logo.png" type="image/png">
+    <link href="style.css" rel="stylesheet">
+    <style>/* small safety: ensure body padding if navbar fixed */ body{padding-top:82px}</style>
+</head>
+<body>
+    <nav class="navbar-wrap">
+        <div class="navbar-inner">
+            <a class="nav-brand" href="index.html">
+                <img class="logo-img" src="logo.png" alt="WasteWise Hub Logo">
+                WasteWise Hub
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-check">
+            <label for="nav-toggle" class="nav-hamburger"><span></span></label>
+            <ul class="nav-links">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="sorting.html">Smart Sorting</a></li>
+                <li><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                <li><a class="nav-link" href="alerts.html">Community Alerts</a></li>
+                <li><a class="nav-link active" href="tips.html">Eco Tips</a></li>
+                <li><a class="nav-link" href="about.html">About</a></li>
+                <li><a class="nav-link nav-profile-link" href="#"><span class="profile-circle">👤</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-wrapper">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Eco Tips &amp; Daily Habits</h2>
+                <p class="section-desc">Simple, actionable suggestions to reduce waste and live more sustainably. Start with one tip today.</p>
+            </div>
+
+            <div class="alert mb-5 featured-tip rounded-4 d-flex align-items-center gap-3 animate-in">
+                <span class="fs-1">⭐</span>
+                <div>
+                    <h5 class="fw-bold mb-1" style="color: var(--green-dark);">Tip of the Day</h5>
+                    <p class="mb-0 small">Carry a reusable water bottle to reduce single-use plastic waste. Every bottle replaced is one less in our landfills and oceans.</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 animate-in delay-1">
+                    <div class="tip-card">
+                        <div class="tip-icon"><span>🛍️</span></div>
+                        <h5 class="fw-bold">Use Reusable Bags</h5>
+                        <p class="small text-muted mb-0">Bring cloth bags when shopping. They last years and prevent hundreds of plastic bags from entering waste streams.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 animate-in delay-2">
+                    <div class="tip-card">
+                        <div class="tip-icon"><span>🍱</span></div>
+                        <h5 class="fw-bold">Pack Waste-Free Lunches</h5>
+                        <p class="small text-muted mb-0">Use reusable containers and cloth napkins. Avoid single-use packaging by preparing meals at home.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 animate-in delay-3">
+                    <div class="tip-card">
+                        <div class="tip-icon"><span>🌱</span></div>
+                        <h5 class="fw-bold">Start Composting</h5>
+                        <p class="small text-muted mb-0">Turn food scraps and yard waste into nutrient-rich soil. Composting reduces methane from landfills.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 animate-in delay-4">
+                    <div class="tip-card">
+                        <div class="tip-icon"><span>💧</span></div>
+                        <h5 class="fw-bold">Reduce Water Waste</h5>
+                        <p class="small text-muted mb-0">Fix leaks promptly and turn off taps when not in use. Small habits save liters every day.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 animate-in delay-5">
+                    <div class="tip-card">
+                        <div class="tip-icon"><span>♻️</span></div>
+                        <h5 class="fw-bold">Sort Waste Correctly</h5>
+                        <p class="small text-muted mb-0">Learn your local sorting rules. Contamination in recycling bins can ruin entire batches of recyclables.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 animate-in delay-5">
+                    <div class="tip-card">
+                        <div class="tip-icon"><span>📚</span></div>
+                        <h5 class="fw-bold">Share Knowledge</h5>
+                        <p class="small text-muted mb-0">Teach friends and family about waste management. Awareness grows when we share what we learn.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container text-center">
+            <div class="footer-social mb-3 d-flex justify-content-center gap-3 flex-wrap">
+                <a href="#" class="btn btn-social" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="btn btn-social" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="btn btn-social" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+            <p class="footer-social-copy mb-3">Follow WasteWise Hub for eco updates, local alerts, and sustainable living tips.</p>
+            <p class="footer-quote mb-3">"The Earth does not belong to us. We belong to the Earth."</p>
+            <p class="footer-text mb-1">© 2026 WasteWise Hub — The Pucci Group, EDUSN International Digital School, Thingangyun Campus</p>
+            <p class="footer-text mb-0">The Pucci Group and Tr. Gloglo</p>
+        </div>
+    </footer>
+</body>
+</html>

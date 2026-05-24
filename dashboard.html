@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard — WasteWise Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="icon" href="logo.png" type="image/png">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar-wrap">
+        <div class="navbar-inner">
+            <a class="nav-brand" href="index.html">
+                <img class="logo-img" src="logo.png" alt="WasteWise Hub Logo">
+                WasteWise Hub
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-check">
+            <label for="nav-toggle" class="nav-hamburger"><span></span></label>
+            <ul class="nav-links">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="sorting.html">Smart Sorting</a></li>
+                <li><a class="nav-link active" href="dashboard.html">Dashboard</a></li>
+                <li><a class="nav-link" href="alerts.html">Community Alerts</a></li>
+                <li><a class="nav-link" href="tips.html">Eco Tips</a></li>
+                <li><a class="nav-link" href="about.html">About</a></li>
+                <li><a class="nav-link nav-profile-link" href="#"><span class="profile-circle">👤</span></a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="page-wrapper">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">System Dashboard</h2>
+                <p class="section-desc">Real-time overview of waste management metrics, sorting accuracy, and community awareness progress.</p>
+            </div>
+            <div class="row g-4 mb-5">
+                <div class="col-lg-3 col-md-6 animate-in delay-1"><div class="dashboard-card text-center"><div class="stat-number">78%</div><div class="stat-label">Sorting Accuracy</div><div class="progress-custom mt-3"><div class="progress-bar-custom" style="width: 78%"></div></div></div></div>
+                <div class="col-lg-3 col-md-6 animate-in delay-2"><div class="dashboard-card text-center"><div class="stat-number">1,240</div><div class="stat-label">Items Sorted This Week</div><div class="mt-2"><span class="status-indicator status-active"></span><span class="small text-success fw-semibold">Active</span></div></div></div>
+                <div class="col-lg-3 col-md-6 animate-in delay-3"><div class="dashboard-card text-center"><div class="stat-number">92%</div><div class="stat-label">Awareness Level</div><div class="progress-custom mt-3"><div class="progress-bar-custom" style="width: 92%"></div></div></div></div>
+                <div class="col-lg-3 col-md-6 animate-in delay-4"><div class="dashboard-card text-center"><div class="stat-number">4/4</div><div class="stat-label">Categories Monitored</div><div class="mt-2"><span class="status-indicator status-active"></span><span class="small text-success fw-semibold">Online</span></div></div></div>
+            </div>
+            <div class="row g-4 mb-5">
+                <div class="col-lg-8 animate-in delay-2">
+                    <div class="dashboard-card">
+                        <h5 class="fw-bold mb-4" style="color: var(--green-dark);">Waste Distribution Overview</h5>
+                        <div class="mb-3"><div class="d-flex justify-content-between mb-1"><span class="small fw-semibold">Recyclable</span><span class="small fw-bold">45%</span></div><div class="chart-bar"><div class="chart-fill fill-recyclable" style="width: 45%">45%</div></div></div>
+                        <div class="mb-3"><div class="d-flex justify-content-between mb-1"><span class="small fw-semibold">Organic</span><span class="small fw-bold">30%</span></div><div class="chart-bar"><div class="chart-fill fill-organic" style="width: 30%">30%</div></div></div>
+                        <div class="mb-3"><div class="d-flex justify-content-between mb-1"><span class="small fw-semibold">Hazardous</span><span class="small fw-bold">8%</span></div><div class="chart-bar"><div class="chart-fill fill-hazardous" style="width: 8%">8%</div></div></div>
+                        <div class="mb-3"><div class="d-flex justify-content-between mb-1"><span class="small fw-semibold">General</span><span class="small fw-bold">17%</span></div><div class="chart-bar"><div class="chart-fill fill-general" style="width: 17%">17%</div></div></div>
+                    </div>
+                </div>
+                <div class="col-lg-4 animate-in delay-3">
+                    <div class="dashboard-card mb-4">
+                        <h5 class="fw-bold mb-3" style="color: var(--green-dark);">System Status</h5>
+                        <div class="status-row d-flex justify-content-between align-items-center"><span class="small">Sorting Module</span><span class="badge bg-success rounded-pill">Operational</span></div>
+                        <div class="status-row d-flex justify-content-between align-items-center"><span class="small">Awareness Tracker</span><span class="badge bg-success rounded-pill">Operational</span></div>
+                        <div class="status-row d-flex justify-content-between align-items-center"><span class="small">Data Collection</span><span class="badge bg-warning text-dark rounded-pill">Updating</span></div>
+                        <div class="status-row d-flex justify-content-between align-items-center"><span class="small">Community Reports</span><span class="badge bg-success rounded-pill">Active</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 mb-5">
+                <div class="col-lg-8 animate-in delay-4">
+                    <div class="dashboard-card">
+                        <h4 class="fw-bold mb-1" style="color: var(--green-dark);">🗑️ Smart Bin Monitoring</h4>
+                        <p class="text-muted small mb-4">Live sensor data from campus smart bins. Fill levels, cleanliness, and collection schedules.</p>
+                        <div class="bin-monitor-row">
+                            <div class="bin-card-fixed">
+                                <div class="bin-visual-fixed"><div class="bin-fill-fixed level-low" style="height: 30%;"></div><span class="bin-emoji-fixed">♻️</span></div>
+                                <div class="bin-name-fixed">Recyclable Bin</div>
+                                <div class="bin-level-fixed">Fill Level: 30%</div>
+                                <span class="bin-badge-fixed bin-badge-ok">Normal</span>
+                                <div class="bin-meta-fixed"><span>🧹 Clean</span><span>📅 Mon</span></div>
+                            </div>
+                            <div class="bin-card-fixed">
+                                <div class="bin-visual-fixed"><div class="bin-fill-fixed level-mid" style="height: 60%;"></div><span class="bin-emoji-fixed">🌱</span></div>
+                                <div class="bin-name-fixed">Organic Bin</div>
+                                <div class="bin-level-fixed">Fill Level: 60%</div>
+                                <span class="bin-badge-fixed bin-badge-warn">Moderate</span>
+                                <div class="bin-meta-fixed"><span>🧹 Moderate</span><span>📅 Tue</span></div>
+                            </div>
+                            <div class="bin-card-fixed">
+                                <div class="bin-visual-fixed"><div class="bin-fill-fixed level-high" style="height: 85%;"></div><span class="bin-emoji-fixed">🗑️</span></div>
+                                <div class="bin-name-fixed">General Bin</div>
+                                <div class="bin-level-fixed">Fill Level: 85%</div>
+                                <span class="bin-badge-fixed bin-badge-danger">Full Soon</span>
+                                <div class="bin-meta-fixed"><span>🧹 Needs Clean</span><span>📅 Today</span></div>
+                            </div>
+                            <div class="bin-card-fixed">
+                                <div class="bin-visual-fixed"><div class="bin-fill-fixed level-low" style="height: 20%; background: linear-gradient(180deg, #FFB74D, #E65100);"></div><span class="bin-emoji-fixed">⚠️</span></div>
+                                <div class="bin-name-fixed">Hazardous Bin</div>
+                                <div class="bin-level-fixed">Fill Level: 20%</div>
+                                <span class="bin-badge-fixed bin-badge-ok">Low Level</span>
+                                <div class="bin-meta-fixed"><span>🧹 Clean</span><span>📅 Monthly</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 animate-in delay-4">
+                    <div class="dashboard-card">
+                        <h5 class="fw-bold mb-3" style="color: var(--green-dark);">Alert Level</h5>
+                        <div class="d-flex align-items-center gap-2 mb-2"><span class="status-indicator status-active"></span><span class="fw-semibold">Normal</span></div>
+                        <p class="small text-muted mb-0">All systems operating within expected parameters.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 mt-4">
+                <div class="col-lg-6 animate-in delay-3"><div class="dashboard-card"><h5 class="fw-bold mb-3" style="color: var(--green-dark);">📅 Collection Schedule</h5><div class="status-row d-flex justify-content-between align-items-center"><span class="small">♻️ Recyclable</span><span class="badge bg-info rounded-pill">Every Monday</span></div><div class="status-row d-flex justify-content-between align-items-center"><span class="small">🌱 Organic</span><span class="badge bg-success rounded-pill">Tue &amp; Fri</span></div><div class="status-row d-flex justify-content-between align-items-center"><span class="small">🗑️ General</span><span class="badge bg-warning text-dark rounded-pill">Daily</span></div><div class="status-row d-flex justify-content-between align-items-center"><span class="small">⚠️ Hazardous</span><span class="badge bg-danger rounded-pill">Monthly</span></div></div></div>
+                <div class="col-lg-6 animate-in delay-4"><div class="dashboard-card"><h5 class="fw-bold mb-3" style="color: var(--green-dark);">📈 Weekly Trend</h5><div class="mb-3"><div class="d-flex justify-content-between mb-1"><span class="small fw-semibold">Monday</span><span class="small fw-bold">180 items</span></div><div class="chart-bar"><div class="chart-fill fill-organic" style="width: 72%">72%</div></div></div><div class="mb-3"><div class="d-flex justify-content-between mb-1"><span class="small fw-semibold">Tuesday</span><span class="small fw-bold">210 items</span></div><div class="chart-bar"><div class="chart-fill fill-recyclable" style="width: 84%">84%</div></div></div><div class="mb-3"><div class="d-flex justify-content-between mb-1"><span class="small fw-semibold">Wednesday</span><span class="small fw-bold">195 items</span></div><div class="chart-bar"><div class="chart-fill fill-organic" style="width: 78%">78%</div></div></div><div class="mb-3"><div class="d-flex justify-content-between mb-1"><span class="small fw-semibold">Thursday</span><span class="small fw-bold">250 items</span></div><div class="chart-bar"><div class="chart-fill fill-recyclable" style="width: 100%">100%</div></div></div><div class="mb-3"><div class="d-flex justify-content-between mb-1"><span class="small fw-semibold">Friday</span><span class="small fw-bold">165 items</span></div><div class="chart-bar"><div class="chart-fill fill-organic" style="width: 66%">66%</div></div></div></div></div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="container text-center">
+            <div class="footer-social mb-3 d-flex justify-content-center gap-3 flex-wrap">
+                <a href="#" class="btn btn-social" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="btn btn-social" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="btn btn-social" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+            <p class="footer-social-copy mb-3">Follow WasteWise Hub for eco updates, local alerts, and sustainable living tips.</p>
+            <p class="footer-quote mb-3">"The Earth does not belong to us. We belong to the Earth."</p>
+            <p class="footer-text mb-1">© 2026 WasteWise Hub — The Pucci Group, EDUSN International Digital School, Thingangyun Campus</p>
+            <p class="footer-text mb-0">The Pucci Group and Tr. Gloglo</p>
+        </div>
+    </footer>
+</body>
+</html>

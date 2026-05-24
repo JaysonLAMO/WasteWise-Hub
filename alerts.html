@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Alerts — WasteWise Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="icon" href="logo.png" type="image/png">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar-wrap">
+        <div class="navbar-inner">
+            <a class="nav-brand" href="index.html">
+                <img class="logo-img" src="logo.png" alt="WasteWise Hub Logo">
+                WasteWise Hub
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-check">
+            <label for="nav-toggle" class="nav-hamburger"><span></span></label>
+            <ul class="nav-links">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link" href="sorting.html">Smart Sorting</a></li>
+                <li><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                <li><a class="nav-link active" href="alerts.html">Community Alerts</a></li>
+                <li><a class="nav-link" href="tips.html">Eco Tips</a></li>
+                <li><a class="nav-link" href="about.html">About</a></li>
+                <li><a class="nav-link nav-profile-link" href="#"><span class="profile-circle">👤</span></a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="page-wrapper">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Community Waste Alerts</h2>
+                <p class="section-desc">Real-time urban cleanliness alerts for Yangon residents. Report issues in your area and stay informed about waste-related problems.</p>
+            </div>
+
+            <!-- HOW ALERTS WORK INFO BOX -->
+            <div class="alert-info-box animate-in">
+                <h5>📢 How Community Alerts Work</h5>
+                <p>WasteWise Hub is a <strong>community-driven alert system</strong>. Residents like you can <strong>report waste issues</strong> (overflowing bins, blocked drains, illegal burning) through the form below. Once submitted, alerts are tracked and displayed on the map so everyone in the area stays informed. The system combines <strong>citizen reports</strong> with <strong>smart bin sensor data</strong> to give a complete picture of urban cleanliness.</p>
+            </div>
+
+            <!-- LIVE ALERT BANNER -->
+            <div class="alert-banner alert-danger animate-in">
+                <span class="alert-banner-icon">🚨</span>
+                <div>
+                    <div class="alert-banner-title">LIVE ALERT — General Bin Overflow Detected <span class="severity-badge severity-high">High Priority</span></div>
+                    <p class="alert-banner-text">Smart bin sensor at Sule Pagoda area reports 85% fill level. Collection crew dispatched.</p>
+                    <span class="alert-banner-time">🕐 Detected 12 minutes ago — Auto-reported by Smart Bin #003</span>
+                </div>
+            </div>
+
+            <!-- YANGON MAP WITH ALERT MARKERS -->
+            <div class="section-header mt-5">
+                <h3 class="section-title">🗺️ Alert Locations — Yangon</h3>
+                <p class="section-desc">Hover over markers on the map to see alert details for each location.</p>
+            </div>
+
+            <div class="map-container-alerts animate-in delay-1">
+                <img src="yangon-map.png" alt="Map of Yangon City">
+                <div class="map-overlay-markers">
+                    <div class="map-pin-marker" style="left: 71%; top: 72%;">
+                        <div class="map-pin-tooltip"><div class="map-pin-tooltip-title">🏪 Thingangyun Market</div><div class="map-pin-tooltip-text">Heavy waste accumulation — High</div></div>
+                        <div class="map-pin-dot dot-red"></div>
+                    </div>
+                    <div class="map-pin-marker" style="left: 52%; top: 76%;">
+                        <div class="map-pin-tooltip"><div class="map-pin-tooltip-title">🌊 Downtown Drains</div><div class="map-pin-tooltip-text">Blocked — Flood risk — High</div></div>
+                        <div class="map-pin-dot dot-red"></div>
+                    </div>
+                    <div class="map-pin-marker" style="left: 49%; top: 56%;">
+                        <div class="map-pin-tooltip"><div class="map-pin-tooltip-title">🚌 Bus Stop Zones</div><div class="map-pin-tooltip-text">Overflowing bins — Moderate</div></div>
+                        <div class="map-pin-dot dot-orange"></div>
+                    </div>
+                    <div class="map-pin-marker" style="left: 18%; top: 41%;">
+                        <div class="map-pin-tooltip"><div class="map-pin-tooltip-title">🔥 Waste Burning</div><div class="map-pin-tooltip-text">Hlaing Township — Air quality — Moderate</div></div>
+                        <div class="map-pin-dot dot-orange"></div>
+                    </div>
+                    <div class="map-pin-marker" style="left: 48%; top: 36%;">
+                        <div class="map-pin-tooltip"><div class="map-pin-tooltip-title">🏫 School Zone</div><div class="map-pin-tooltip-text">Bahan Township — Litter — Low</div></div>
+                        <div class="map-pin-dot dot-green"></div>
+                    </div>
+                    <div class="map-pin-marker" style="left: 35%; top: 18%;">
+                        <div class="map-pin-tooltip"><div class="map-pin-tooltip-title">🐀 Pest Activity</div><div class="map-pin-tooltip-text">Insein Market — Elevated pests — Moderate</div></div>
+                        <div class="map-pin-dot dot-orange"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- REPORT AN ISSUE FORM -->
+            <div class="alert-submission animate-in delay-2">
+                <h4>📝 Report a Waste Issue</h4>
+                <p class="subtitle">Help keep Yangon clean by reporting waste problems in your area. Your report will be displayed on the community alert map.</p>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label for="report-name">Your Name</label>
+                        <input type="text" id="report-name" placeholder="Enter your name">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="report-location">Location / Township</label>
+                        <input type="text" id="report-location" placeholder="e.g., Thingangyun, Downtown">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="report-type">Issue Type</label>
+                        <select id="report-type">
+                            <option value="">Select an issue type</option>
+                            <option value="overflow">🗑️ Overflowing Bin</option>
+                            <option value="drain">🌊 Blocked Drain</option>
+                            <option value="burning">🔥 Illegal Waste Burning</option>
+                            <option value="litter">🧹 Litter Accumulation</option>
+                            <option value="pest">🐀 Pest Activity</option>
+                            <option value="other">❓ Other</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="report-severity">Severity Level</label>
+                        <select id="report-severity">
+                            <option value="low">🟢 Low — Minor issue</option>
+                            <option value="moderate">🟡 Moderate — Needs attention</option>
+                            <option value="high">🔴 High — Urgent action needed</option>
+                        </select>
+                    </div>
+                    <div class="col-12">
+                        <label for="report-desc">Description</label>
+                        <textarea id="report-desc" placeholder="Describe the waste issue you're reporting..."></textarea>
+                    </div>
+                    <div class="col-12 text-center mt-2">
+                        <button class="btn-submit-alert">📤 Submit Report</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ACTIVE ALERTS SECTION -->
+            <div class="section-header mt-5">
+                <h3 class="section-title">⚠️ Active Waste Alerts</h3>
+                <p class="section-desc">Current waste-related issues reported across Yangon. Click any alert for full details.</p>
+            </div>
+
+            <details class="alert-detail animate-in delay-1">
+                <summary>
+                    <span style="font-size:1.8rem;">🏪</span>
+                    <div><span class="fw-bold" style="color:var(--green-dark);font-size:1rem;">Thingangyun Market Area</span><span class="severity-badge severity-high">High</span><br><span class="small text-muted">Heavy waste accumulation reported near market entrance</span></div>
+                </summary>
+                <div class="alert-content-inner">
+                    <p style="font-size:0.9rem;color:var(--text-color);opacity:0.8;line-height:1.7;">Multiple vendors report overflowing waste bins at Thingangyun Market. Mixed waste (organic + plastic) is piling up on sidewalks, creating blockage for pedestrians and a potential health hazard.</p>
+                    <div class="alert-meta-row">
+                        <span class="alert-meta-item">📍 Thingangyun Township</span>
+                        <span class="alert-meta-item">🕐 Reported 2 hours ago</span>
+                        <span class="alert-meta-item">📊 Severity: High</span>
+                        <span class="alert-meta-item">🗑️ Bin Status: Overflowing</span>
+                    </div>
+                    <div class="mt-3 p-3 rounded-3" style="background:#FFF3E0;border-left:4px solid #E65100;">
+                        <strong style="color:#E65100;">⚠️ Recommended Action:</strong>
+                        <span class="small" style="color:var(--text-color);"> Avoid the market entrance area. Use separated bins at the rear of the market.</span>
+                    </div>
+                </div>
+            </details>
+
+            <details class="alert-detail animate-in delay-2">
+                <summary>
+                    <span style="font-size:1.8rem;">🌊</span>
+                    <div><span class="fw-bold" style="color:var(--green-dark);font-size:1rem;">Downtown Drain Areas — Strand Road</span><span class="severity-badge severity-high">High</span><br><span class="small text-muted">Blocked drainage from litter — flood risk during rain</span></div>
+                </summary>
+                <div class="alert-content-inner">
+                    <p style="font-size:0.9rem;color:var(--text-color);opacity:0.8;line-height:1.7;">Drainage systems along Strand Road are partially blocked by plastic bags, food packaging, and general litter. With the rainy season approaching, this poses a serious flooding risk.</p>
+                    <div class="alert-meta-row">
+                        <span class="alert-meta-item">📍 Downtown Yangon, Strand Road</span>
+                        <span class="alert-meta-item">🕐 Reported 5 hours ago</span>
+                        <span class="alert-meta-item">📊 Severity: High</span>
+                        <span class="alert-meta-item">💧 Flood Risk: Elevated</span>
+                    </div>
+                    <div class="mt-3 p-3 rounded-3" style="background:#FFEBEE;border-left:4px solid #C62828;">
+                        <strong style="color:#C62828;">🚨 Urgent:</strong>
+                        <span class="small" style="color:var(--text-color);"> Do NOT throw any waste into drainage systems. Rain expected this week — flooding likely if not cleared.</span>
+                    </div>
+                </div>
+            </details>
+
+            <details class="alert-detail animate-in delay-3">
+                <summary>
+                    <span style="font-size:1.8rem;">🚌</span>
+                    <div><span class="fw-bold" style="color:var(--green-dark);font-size:1rem;">Bus Stop Zones — Multiple Locations</span><span class="severity-badge severity-moderate">Moderate</span><br><span class="small text-muted">Overflowing public bins detected at 3 bus stops</span></div>
+                </summary>
+                <div class="alert-content-inner">
+                    <p style="font-size:0.9rem;color:var(--text-color);opacity:0.8;line-height:1.7;">Public waste bins at three major bus stops (Pyay Road junction, Bogyoke Market stop, and Tamwe roundabout) are overflowing.</p>
+                    <div class="alert-meta-row">
+                        <span class="alert-meta-item">📍 Pyay Rd, Bogyoke, Tamwe</span>
+                        <span class="alert-meta-item">🕐 Reported 3 hours ago</span>
+                        <span class="alert-meta-item">📊 Severity: Moderate</span>
+                        <span class="alert-meta-item">🗑️ 3 bins affected</span>
+                    </div>
+                    <div class="mt-3 p-3 rounded-3" style="background:#FFF3E0;border-left:4px solid #E65100;">
+                        <strong style="color:#E65100;">💡 Suggestion:</strong>
+                        <span class="small" style="color:var(--text-color);"> If bins are full, please carry your waste home or to the next available bin.</span>
+                    </div>
+                </div>
+            </details>
+
+            <details class="alert-detail animate-in delay-4">
+                <summary>
+                    <span style="font-size:1.8rem;">🔥</span>
+                    <div><span class="fw-bold" style="color:var(--green-dark);font-size:1rem;">Open Waste Burning — Hlaing Township</span><span class="severity-badge severity-moderate">Moderate</span><br><span class="small text-muted">Residents burning mixed waste — air quality concern</span></div>
+                </summary>
+                <div class="alert-content-inner">
+                    <p style="font-size:0.9rem;color:var(--text-color);opacity:0.8;line-height:1.7;">Reports of open burning of mixed waste (including plastic) in Hlaing Township. Burning plastic releases toxic fumes including dioxins, which are harmful to health.</p>
+                    <div class="alert-meta-row">
+                        <span class="alert-meta-item">📍 Hlaing Township, Creek area</span>
+                        <span class="alert-meta-item">🕐 Reported 6 hours ago</span>
+                        <span class="alert-meta-item">📊 Severity: Moderate</span>
+                        <span class="alert-meta-item">💨 Air Quality: Poor</span>
+                    </div>
+                    <div class="mt-3 p-3 rounded-3" style="background:#E3F2FD;border-left:4px solid #1565C0;">
+                        <strong style="color:#1565C0;">ℹ️ Health Notice:</strong>
+                        <span class="small" style="color:var(--text-color);"> Never burn plastic or mixed waste. Report burning incidents to local authorities.</span>
+                    </div>
+                </div>
+            </details>
+
+            <details class="alert-detail animate-in delay-5">
+                <summary>
+                    <span style="font-size:1.8rem;">🏫</span>
+                    <div><span class="fw-bold" style="color:var(--green-dark);font-size:1rem;">School Zone Cleanliness — Bahan Township</span><span class="severity-badge severity-low">Low</span><br><span class="small text-muted">Litter accumulation near school gates</span></div>
+                </summary>
+                <div class="alert-content-inner">
+                    <p style="font-size:0.9rem;color:var(--text-color);opacity:0.8;line-height:1.7;">Snack wrappers, drink bottles, and food waste accumulating near school gates in Bahan Township during pickup hours. This sets a poor example for students.</p>
+                    <div class="alert-meta-row">
+                        <span class="alert-meta-item">📍 Bahan Township, School Zone</span>
+                        <span class="alert-meta-item">🕐 Reported 1 day ago</span>
+                        <span class="alert-meta-item">📊 Severity: Low</span>
+                        <span class="alert-meta-item">🎓 Affects: 2 schools</span>
+                    </div>
+                    <div class="mt-3 p-3 rounded-3" style="background:#E8F5E9;border-left:4px solid #2E7D32;">
+                        <strong style="color:#2E7D32;">✅ Positive Action:</strong>
+                        <span class="small" style="color:var(--text-color);"> Schools are planning a cleanliness awareness campaign next week.</span>
+                    </div>
+                </div>
+            </details>
+
+            <details class="alert-detail animate-in delay-5">
+                <summary>
+                    <span style="font-size:1.8rem;">🐀</span>
+                    <div><span class="fw-bold" style="color:var(--green-dark);font-size:1rem;">Pest Activity — Insein Market Area</span><span class="severity-badge severity-moderate">Moderate</span><br><span class="small text-muted">Increased rodent and insect activity near waste piles</span></div>
+                </summary>
+                <div class="alert-content-inner">
+                    <p style="font-size:0.9rem;color:var(--text-color);opacity:0.8;line-height:1.7;">Unmanaged organic waste piles near Insein Market are attracting rats, flies, and cockroaches. This poses a disease transmission risk to nearby food vendors.</p>
+                    <div class="alert-meta-row">
+                        <span class="alert-meta-item">📍 Insein Township, Market</span>
+                        <span class="alert-meta-item">🕐 Reported 8 hours ago</span>
+                        <span class="alert-meta-item">📊 Severity: Moderate</span>
+                        <span class="alert-meta-item">🐀 Pest Level: Elevated</span>
+                    </div>
+                    <div class="mt-3 p-3 rounded-3" style="background:#FFF3E0;border-left:4px solid #E65100;">
+                        <strong style="color:#E65100;">⚠️ Health Risk:</strong>
+                        <span class="small" style="color:var(--text-color);"> Avoid contact with waste piles. Keep food covered. Report pest sightings.</span>
+                    </div>
+                </div>
+            </details>
+
+            <!-- URBAN IMPACT SECTION -->
+            <div class="section-header mt-5">
+                <h3 class="section-title">🏙️ Urban Impact — Why Waste Matters</h3>
+                <p class="section-desc">Improper waste management directly affects Yangon residents' daily lives.</p>
+            </div>
+            <div class="row g-4 mb-5">
+                <div class="col-md-4 animate-in delay-1"><div class="impact-card impact-flood"><span class="impact-emoji">🌊</span><div class="impact-name">Blocked Drains &amp; Flooding</div><p class="impact-desc">Plastic bags and packaging clog Yangon's drainage systems. During monsoon season, blocked drains cause street flooding.</p></div></div>
+                <div class="col-md-4 animate-in delay-2"><div class="impact-card impact-air"><span class="impact-emoji">💨</span><div class="impact-name">Unhealthy Air Quality</div><p class="impact-desc">Open burning of mixed waste releases toxic fumes including dioxins and microplastics.</p></div></div>
+                <div class="col-md-4 animate-in delay-3"><div class="impact-card impact-pest"><span class="impact-emoji">🐀</span><div class="impact-name">Pests &amp; Disease</div><p class="impact-desc">Unmanaged waste piles attract rats, flies, and mosquitoes that spread diseases like dengue fever.</p></div></div>
+                <div class="col-md-4 animate-in delay-4"><div class="impact-card impact-smell"><span class="impact-emoji">🤢</span><div class="impact-name">Bad Smells &amp; Discomfort</div><p class="impact-desc">Rotting organic waste in general bins creates strong odors that affect nearby shops and homes.</p></div></div>
+                <div class="col-md-4 animate-in delay-5"><div class="impact-card impact-health"><span class="impact-emoji">🏥</span><div class="impact-name">Public Health Risks</div><p class="impact-desc">Contaminated water from waste runoff and toxic smoke from burning create serious health risks.</p></div></div>
+                <div class="col-md-4 animate-in delay-5"><div class="impact-card"><span class="impact-emoji">🏙️</span><div class="impact-name">SDG 11 — Sustainable Cities</div><p class="impact-desc">Proper waste management supports UN Sustainable Development Goal 11: making cities safe and sustainable.</p></div></div>
+            </div>
+
+            <!-- CITIZEN ACTIONS -->
+            <div class="section-header mt-5">
+                <h3 class="section-title">✊ What You Can Do — Citizen Actions</h3>
+                <p class="section-desc">Every resident can help solve Yangon's waste problems.</p>
+            </div>
+            <div class="row g-4 mb-5">
+                <div class="col-md-6 animate-in delay-1"><div class="action-card"><div class="action-number">1</div><p class="action-text"><strong>Use separated bins</strong> to reduce overflow. When you sort waste correctly, recycling bins fill slower.</p></div></div>
+                <div class="col-md-6 animate-in delay-2"><div class="action-card"><div class="action-number">2</div><p class="action-text"><strong>Never throw waste into drainage systems.</strong> Blocked drains cause flooding during Yangon's rainy season.</p></div></div>
+                <div class="col-md-6 animate-in delay-3"><div class="action-card"><div class="action-number">3</div><p class="action-text"><strong>Report overflowing bins</strong> using the form above. Early reporting prevents waste from piling up.</p></div></div>
+                <div class="col-md-6 animate-in delay-4"><div class="action-card"><div class="action-number">4</div><p class="action-text"><strong>Never burn plastic or mixed waste.</strong> Toxic fumes harm your family and neighbors.</p></div></div>
+                <div class="col-md-6 animate-in delay-5"><div class="action-card"><div class="action-number">5</div><p class="action-text"><strong>Compost food scraps at home.</strong> Organic waste in landfills creates methane gas.</p></div></div>
+                <div class="col-md-6 animate-in delay-5"><div class="action-card"><div class="action-number">6</div><p class="action-text"><strong>Carry your waste home</strong> if public bins are full. Leaving waste on the ground makes the problem worse.</p></div></div>
+            </div>
+
+            <div class="alert-banner alert-info animate-in">
+                <span class="alert-banner-icon">ℹ️</span>
+                <div>
+                    <div class="alert-banner-title">About Community Alerts</div>
+                    <p class="alert-banner-text">This is a <strong>community-driven alert system</strong>. Residents report waste issues through the submission form above. Reports are then displayed on the map and alert feed so everyone stays informed. Smart bin sensors also auto-report overflow data. Together, citizen reports and sensor data create a complete picture of urban cleanliness.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container text-center">
+            <div class="footer-social mb-3 d-flex justify-content-center gap-3 flex-wrap">
+                <a href="#" class="btn btn-social" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="btn btn-social" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="btn btn-social" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+            <p class="footer-social-copy mb-3">Follow WasteWise Hub for eco updates, local alerts, and sustainable living tips.</p>
+            <p class="footer-quote mb-3">"The Earth does not belong to us. We belong to the Earth."</p>
+            <p class="footer-text mb-1">© 2026 WasteWise Hub — The Pucci Group, EDUSN International Digital School, Thingangyun Campus</p>
+            <p class="footer-text mb-0">The Pucci Group and Tr. Gloglo</p>
+        </div>
+    </footer>
+</body>
+</html>

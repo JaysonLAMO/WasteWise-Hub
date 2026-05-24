@@ -1,0 +1,193 @@
+<!-- sorting.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Sorting Guide — WasteWise Hub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="icon" href="logo.png" type="image/png">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar-wrap">
+        <div class="navbar-inner">
+            <a class="nav-brand" href="index.html">
+                <img class="logo-img" src="logo.png" alt="WasteWise Hub Logo">
+                WasteWise Hub
+            </a>
+            <input type="checkbox" id="nav-toggle" class="nav-toggle-check">
+            <label for="nav-toggle" class="nav-hamburger"><span></span></label>
+            <ul class="nav-links">
+                <li><a class="nav-link" href="index.html">Home</a></li>
+                <li><a class="nav-link active" href="sorting.html">Smart Sorting</a></li>
+                <li><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                <li><a class="nav-link" href="alerts.html">Community Alerts</a></li>
+                <li><a class="nav-link" href="tips.html">Eco Tips</a></li>
+                <li><a class="nav-link" href="about.html">About</a></li>
+                <li><a class="nav-link nav-profile-link" href="#"><span class="profile-circle">👤</span></a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="page-wrapper">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Smart Waste Sorting Guide</h2>
+                <p class="section-desc mx-auto">Click on any waste item to discover which bin it belongs to, its recyclability, and environmental impact.</p>
+            </div>
+            <div class="row g-3 mb-4">
+                <div class="col-md-3 col-6"><div class="p-3 rounded-3 text-center" style="background:#E3F2FD;border-left:4px solid #1565C0;"><strong style="color:#1565C0;">♻️ Recyclable</strong><br><small class="text-muted">Can be reprocessed</small></div></div>
+                <div class="col-md-3 col-6"><div class="p-3 rounded-3 text-center" style="background:#E8F5E9;border-left:4px solid #2E7D32;"><strong style="color:#2E7D32;">🌱 Organic</strong><br><small class="text-muted">Biodegradable</small></div></div>
+                <div class="col-md-3 col-6"><div class="p-3 rounded-3 text-center" style="background:#FFF3E0;border-left:4px solid #E65100;"><strong style="color:#E65100;">⚠️ Hazardous</strong><br><small class="text-muted">Needs special care</small></div></div>
+                <div class="col-md-3 col-6"><div class="p-3 rounded-3 text-center" style="background:#F5F5F5;border-left:4px solid #616161;"><strong style="color:#616161;">🗑️ General</strong><br><small class="text-muted">Landfill bound</small></div></div>
+            </div>
+            <div class="sorting-accordion">
+                <details class="waste-item animate-in delay-1">
+                    <summary><span class="waste-emoji">🥤</span><div><span class="waste-name">Plastic Bottle</span><br><span class="waste-hint">PET plastic drink container</span></div><span class="waste-bin-badge badge-recycle">♻️ Recyclable</span></summary>
+                    <div class="waste-details">
+                        <div class="detail-grid">
+                            <div class="detail-card"><div class="detail-icon">📦</div><div class="detail-label">Bin Type</div><div class="detail-value" style="color:#1565C0;">Recyclable</div></div>
+                            <div class="detail-card"><div class="detail-icon">♻️</div><div class="detail-label">Recyclable?</div><div class="detail-value">Yes — 100%</div></div>
+                            <div class="detail-card"><div class="detail-icon">⏱️</div><div class="detail-label">Decompose Time</div><div class="detail-value">450 years</div></div>
+                            <div class="detail-card"><div class="detail-icon">🌍</div><div class="detail-label">Env. Impact</div><div class="detail-value">High</div><div class="impact-bar"><div class="impact-fill impact-high"></div></div></div>
+                        </div>
+                        <div class="recycle-note"><strong>♻️ Recycling Tip:</strong> Rinse the bottle, remove the cap, and crush it to save space. Recycled PET can become fleece jackets or new bottles.</div>
+                    </div>
+                </details>
+                <details class="waste-item animate-in delay-2">
+                    <summary><span class="waste-emoji">🍎</span><div><span class="waste-name">Apple Core</span><br><span class="waste-hint">Leftover fruit remains</span></div><span class="waste-bin-badge badge-organic">🌱 Organic</span></summary>
+                    <div class="waste-details">
+                        <div class="detail-grid">
+                            <div class="detail-card"><div class="detail-icon">📦</div><div class="detail-label">Bin Type</div><div class="detail-value" style="color:#2E7D32;">Organic</div></div>
+                            <div class="detail-card"><div class="detail-icon">♻️</div><div class="detail-label">Recyclable?</div><div class="detail-value">Compostable</div></div>
+                            <div class="detail-card"><div class="detail-icon">⏱️</div><div class="detail-label">Decompose Time</div><div class="detail-value">2 – 8 weeks</div></div>
+                            <div class="detail-card"><div class="detail-icon">🌍</div><div class="detail-label">Env. Impact</div><div class="detail-value">Low</div><div class="impact-bar"><div class="impact-fill impact-low"></div></div></div>
+                        </div>
+                        <div class="recycle-note"><strong>🌱 Eco Fact:</strong> Apple cores decompose quickly and make excellent compost. Never throw food waste in landfill — it creates methane gas!</div>
+                    </div>
+                </details>
+                <details class="waste-item animate-in delay-3">
+                    <summary><span class="waste-emoji">🔋</span><div><span class="waste-name">Used Battery</span><br><span class="waste-hint">AA, AAA, or button cell</span></div><span class="waste-bin-badge badge-hazard">⚠️ Hazardous</span></summary>
+                    <div class="waste-details">
+                        <div class="detail-grid">
+                            <div class="detail-card"><div class="detail-icon">📦</div><div class="detail-label">Bin Type</div><div class="detail-value" style="color:#E65100;">Hazardous</div></div>
+                            <div class="detail-card"><div class="detail-icon">♻️</div><div class="detail-label">Recyclable?</div><div class="detail-value">Special recycling</div></div>
+                            <div class="detail-card"><div class="detail-icon">⏱️</div><div class="detail-label">Decompose Time</div><div class="detail-value">100+ years</div></div>
+                            <div class="detail-card"><div class="detail-icon">🌍</div><div class="detail-label">Env. Impact</div><div class="detail-value">Very High</div><div class="impact-bar"><div class="impact-fill impact-high"></div></div></div>
+                        </div>
+                        <div class="recycle-note" style="background:linear-gradient(135deg,#FFF3E0,#FFE0B2);border-left-color:#E65100;"><strong>⚠️ Warning:</strong> Batteries contain toxic metals like mercury, lead, and cadmium. One battery can contaminate 1,000 liters of water.</div>
+                    </div>
+                </details>
+                <details class="waste-item animate-in delay-4">
+                    <summary><span class="waste-emoji">🧻</span><div><span class="waste-name">Used Tissue Paper</span><br><span class="waste-hint">Contaminated paper product</span></div><span class="waste-bin-badge badge-general">🗑️ General</span></summary>
+                    <div class="waste-details">
+                        <div class="detail-grid">
+                            <div class="detail-card"><div class="detail-icon">📦</div><div class="detail-label">Bin Type</div><div class="detail-value" style="color:#616161;">General</div></div>
+                            <div class="detail-card"><div class="detail-icon">♻️</div><div class="detail-label">Recyclable?</div><div class="detail-value">No — contaminated</div></div>
+                            <div class="detail-card"><div class="detail-icon">⏱️</div><div class="detail-label">Decompose Time</div><div class="detail-value">2 – 4 weeks</div></div>
+                            <div class="detail-card"><div class="detail-icon">🌍</div><div class="detail-label">Env. Impact</div><div class="detail-value">Low</div><div class="impact-bar"><div class="impact-fill impact-low"></div></div></div>
+                        </div>
+                        <div class="recycle-note" style="background:linear-gradient(135deg,#F5F5F5,#E0E0E0);border-left-color:#616161;"><strong>🗑️ Why not recyclable?</strong> Used tissues are contaminated with germs. Use cloth handkerchiefs as a sustainable alternative!</div>
+                    </div>
+                </details>
+                <details class="waste-item animate-in delay-5">
+                    <summary><span class="waste-emoji">📰</span><div><span class="waste-name">Old Newspaper</span><br><span class="waste-hint">Clean paper product</span></div><span class="waste-bin-badge badge-recycle">♻️ Recyclable</span></summary>
+                    <div class="waste-details">
+                        <div class="detail-grid">
+                            <div class="detail-card"><div class="detail-icon">📦</div><div class="detail-label">Bin Type</div><div class="detail-value" style="color:#1565C0;">Recyclable</div></div>
+                            <div class="detail-card"><div class="detail-icon">♻️</div><div class="detail-label">Recyclable?</div><div class="detail-value">Yes — up to 7 times</div></div>
+                            <div class="detail-card"><div class="detail-icon">⏱️</div><div class="detail-label">Decompose Time</div><div class="detail-value">2 – 6 weeks</div></div>
+                            <div class="detail-card"><div class="detail-icon">🌍</div><div class="detail-label">Env. Impact</div><div class="detail-value">Medium</div><div class="impact-bar"><div class="impact-fill impact-mid"></div></div></div>
+                        </div>
+                        <div class="recycle-note"><strong>♻️ Recycling Tip:</strong> One ton of recycled paper saves 17 trees, 7,000 gallons of water, and 380 gallons of oil.</div>
+                    </div>
+                </details>
+                <details class="waste-item animate-in delay-1">
+                    <summary><span class="waste-emoji">🥚</span><div><span class="waste-name">Eggshells</span><br><span class="waste-hint">Kitchen food scrap</span></div><span class="waste-bin-badge badge-organic">🌱 Organic</span></summary>
+                    <div class="waste-details">
+                        <div class="detail-grid">
+                            <div class="detail-card"><div class="detail-icon">📦</div><div class="detail-label">Bin Type</div><div class="detail-value" style="color:#2E7D32;">Organic</div></div>
+                            <div class="detail-card"><div class="detail-icon">♻️</div><div class="detail-label">Recyclable?</div><div class="detail-value">Compostable</div></div>
+                            <div class="detail-card"><div class="detail-icon">⏱️</div><div class="detail-label">Decompose Time</div><div class="detail-value">3 – 4 weeks</div></div>
+                            <div class="detail-card"><div class="detail-icon">🌍</div><div class="detail-label">Env. Impact</div><div class="detail-value">Low</div><div class="impact-bar"><div class="impact-fill impact-low"></div></div></div>
+                        </div>
+                        <div class="recycle-note"><strong>🌱 Eco Fact:</strong> Crushed eggshells add calcium to soil and deter slugs naturally. A perfect zero-waste item!</div>
+                    </div>
+                </details>
+                <details class="waste-item animate-in delay-2">
+                    <summary><span class="waste-emoji">💡</span><div><span class="waste-name">Broken Light Bulb</span><br><span class="waste-hint">CFL or fluorescent bulb</span></div><span class="waste-bin-badge badge-hazard">⚠️ Hazardous</span></summary>
+                    <div class="waste-details">
+                        <div class="detail-grid">
+                            <div class="detail-card"><div class="detail-icon">📦</div><div class="detail-label">Bin Type</div><div class="detail-value" style="color:#E65100;">Hazardous</div></div>
+                            <div class="detail-card"><div class="detail-icon">♻️</div><div class="detail-label">Recyclable?</div><div class="detail-value">Special recycling</div></div>
+                            <div class="detail-card"><div class="detail-icon">⏱️</div><div class="detail-label">Decompose Time</div><div class="detail-value">Does not decompose</div></div>
+                            <div class="detail-card"><div class="detail-icon">🌍</div><div class="detail-label">Env. Impact</div><div class="detail-value">Very High</div><div class="impact-bar"><div class="impact-fill impact-high"></div></div></div>
+                        </div>
+                        <div class="recycle-note" style="background:linear-gradient(135deg,#FFF3E0,#FFE0B2);border-left-color:#E65100;"><strong>⚠️ Warning:</strong> CFL bulbs contain mercury vapor. If broken, ventilate the room for 15 minutes.</div>
+                    </div>
+                </details>
+                <details class="waste-item animate-in delay-3">
+                    <summary><span class="waste-emoji">🍬</span><div><span class="waste-name">Candy Wrapper</span><br><span class="waste-hint">Mixed plastic and foil</span></div><span class="waste-bin-badge badge-general">🗑️ General</span></summary>
+                    <div class="waste-details">
+                        <div class="detail-grid">
+                            <div class="detail-card"><div class="detail-icon">📦</div><div class="detail-label">Bin Type</div><div class="detail-value" style="color:#616161;">General</div></div>
+                            <div class="detail-card"><div class="detail-icon">♻️</div><div class="detail-label">Recyclable?</div><div class="detail-value">No — mixed materials</div></div>
+                            <div class="detail-card"><div class="detail-icon">⏱️</div><div class="detail-label">Decompose Time</div><div class="detail-value">20 – 50 years</div></div>
+                            <div class="detail-card"><div class="detail-icon">🌍</div><div class="detail-label">Env. Impact</div><div class="detail-value">Medium</div><div class="impact-bar"><div class="impact-fill impact-mid"></div></div></div>
+                        </div>
+                        <div class="recycle-note" style="background:linear-gradient(135deg,#F5F5F5,#E0E0E0);border-left-color:#616161;"><strong>🗑️ Why not recyclable?</strong> Candy wrappers combine plastic, foil, and adhesive layers that can't be separated.</div>
+                    </div>
+                </details>
+                <details class="waste-item animate-in delay-4">
+                    <summary><span class="waste-emoji">🫙</span><div><span class="waste-name">Glass Jar</span><br><span class="waste-hint">Food container glass</span></div><span class="waste-bin-badge badge-recycle">♻️ Recyclable</span></summary>
+                    <div class="waste-details">
+                        <div class="detail-grid">
+                            <div class="detail-card"><div class="detail-icon">📦</div><div class="detail-label">Bin Type</div><div class="detail-value" style="color:#1565C0;">Recyclable</div></div>
+                            <div class="detail-card"><div class="detail-icon">♻️</div><div class="detail-label">Recyclable?</div><div class="detail-value">Yes — infinitely!</div></div>
+                            <div class="detail-card"><div class="detail-icon">⏱️</div><div class="detail-label">Decompose Time</div><div class="detail-value">1 million years</div></div>
+                            <div class="detail-card"><div class="detail-icon">🌍</div><div class="detail-label">Env. Impact</div><div class="detail-value">High (if not recycled)</div><div class="impact-bar"><div class="impact-fill impact-high"></div></div></div>
+                        </div>
+                        <div class="recycle-note"><strong>♻️ Recycling Tip:</strong> Glass can be recycled endlessly without losing quality! Rinse jars and sort by color if required.</div>
+                    </div>
+                </details>
+                <details class="waste-item animate-in delay-5">
+                    <summary><span class="waste-emoji">☕</span><div><span class="waste-name">Coffee Grounds</span><br><span class="waste-hint">Used brewing residue</span></div><span class="waste-bin-badge badge-organic">🌱 Organic</span></summary>
+                    <div class="waste-details">
+                        <div class="detail-grid">
+                            <div class="detail-card"><div class="detail-icon">📦</div><div class="detail-label">Bin Type</div><div class="detail-value" style="color:#2E7D32;">Organic</div></div>
+                            <div class="detail-card"><div class="detail-icon">♻️</div><div class="detail-label">Recyclable?</div><div class="detail-value">Compostable</div></div>
+                            <div class="detail-card"><div class="detail-icon">⏱️</div><div class="detail-label">Decompose Time</div><div class="detail-value">2 – 3 weeks</div></div>
+                            <div class="detail-card"><div class="detail-icon">🌍</div><div class="detail-label">Env. Impact</div><div class="detail-value">Low</div><div class="impact-bar"><div class="impact-fill impact-low"></div></div></div>
+                        </div>
+                        <div class="recycle-note"><strong>🌱 Eco Fact:</strong> Coffee grounds are rich in nitrogen, phosphorus, and potassium — perfect plant fertilizer!</div>
+                    </div>
+                </details>
+            </div>
+            <div class="tips-highlight mt-5">
+                <h5 class="fw-bold mb-3" style="color: var(--green-dark);">📋 Quick Sorting Rules</h5>
+                <div class="row g-3">
+                    <div class="col-md-4"><div class="d-flex align-items-start gap-2"><span class="fs-4 fw-bold" style="color: var(--green-primary);">1</span><p class="small mb-0">Always rinse containers before recycling to avoid contaminating the whole batch.</p></div></div>
+                    <div class="col-md-4"><div class="d-flex align-items-start gap-2"><span class="fs-4 fw-bold" style="color: var(--green-primary);">2</span><p class="small mb-0">Separate organic waste to reduce landfill volume and methane gas emissions.</p></div></div>
+                    <div class="col-md-4"><div class="d-flex align-items-start gap-2"><span class="fs-4 fw-bold" style="color: var(--green-primary);">3</span><p class="small mb-0">Never mix hazardous waste with other bins. It requires special collection points.</p></div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="container text-center">
+            <div class="footer-social mb-3 d-flex justify-content-center gap-3 flex-wrap">
+                <a href="#" class="btn btn-social" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="btn btn-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="btn btn-social" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="btn btn-social" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+            <p class="footer-social-copy mb-3">Follow WasteWise Hub for eco updates, local alerts, and sustainable living tips.</p>
+            <p class="footer-quote mb-3">"The Earth does not belong to us. We belong to the Earth."</p>
+            <p class="footer-text mb-1">© 2026 WasteWise Hub — The Pucci Group, EDUSN International Digital School, Thingangyun Campus</p>
+            <p class="footer-text mb-0">The Pucci Group and Tr. Gloglo</p>
+        </div>
+    </footer>
+</body>
+</html>
